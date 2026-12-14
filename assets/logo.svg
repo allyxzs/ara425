@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" font-family="Courier New, monospace">
+  <rect x="6" y="6" width="228" height="228" rx="18" fill="#2e2c28"/>
+  <rect x="6" y="6" width="228" height="228" rx="18" fill="none" stroke="#a8894e" stroke-width="3"/>
+  <!-- tambor com papel quadriculado -->
+  <rect x="34" y="62" width="172" height="104" rx="6" fill="#f3ead2"/>
+  <path d="M52 62v104M76 62v104M100 62v104M124 62v104M148 62v104M172 62v104M34 86h172M34 110h172M34 134h172" stroke="#c9b98f" stroke-width="1.4"/>
+  <ellipse cx="34" cy="114" rx="10" ry="54" fill="#6e4f2c" stroke="#3d2a12" stroke-width="2"/>
+  <ellipse cx="206" cy="114" rx="10" ry="54" fill="#6e4f2c" stroke="#3d2a12" stroke-width="2"/>
+  <!-- traço da agulha: calmo, pico, calmo, pico maior -->
+  <path d="M44 138 H78 L90 84 L102 138 H126 L140 70 L154 138 H196" fill="none" stroke="#26355e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="90" cy="84" r="5" fill="#a33b26"/>
+  <circle cx="140" cy="70" r="5" fill="#a33b26"/>
+  <!-- braço e pivô -->
+  <line x1="206" y1="40" x2="140" y2="70" stroke="#3a3a3a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="206" cy="40" r="11" fill="#c8a75e" stroke="#6d5527" stroke-width="3"/>
+  <!-- base de madeira -->
+  <rect x="26" y="172" width="188" height="16" rx="3" fill="#553b1f"/>
+  <text x="120" y="216" text-anchor="middle" font-size="21" letter-spacing="4" fill="#e3cf96">ARA 425</text>
+</svg>
