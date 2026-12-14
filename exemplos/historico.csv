@@ -1,0 +1,7 @@
+teste;resultado;duracao_s;commit;sequencia
+test_checkout_cupom;passou;0,9;abc123;1
+test_checkout_cupom;falhou;2,7;abc123;2
+test_checkout_cupom;passou;0,8;def456;3
+test_checkout_cupom;falhou;2,9;def456;4
+test_soma_total;passou;0,05;abc123;1
+test_soma_total;passou;0,06;def456;2

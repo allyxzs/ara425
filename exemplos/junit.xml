@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="checkout" tests="3">
+    <properties>
+      <property name="commit" value="abc123"/>
+    </properties>
+    <testcase classname="checkout" name="test_cupom" time="2.7">
+      <failure message="total divergente">AssertionError</failure>
+    </testcase>
+    <testcase classname="checkout" name="test_soma_total" time="0.05"/>
+    <testcase classname="checkout" name="test_frete_gratis" time="0.0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+</testsuites>
